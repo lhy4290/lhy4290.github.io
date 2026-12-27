@@ -34,7 +34,8 @@ const CONFIG = {
           'lhy4290/HackRail-TransferPlatform',
           'lhy4290/PrecogRail',
           'lhy4290/ScrewSense',
-          'lhy4290/SubsidySystem'
+          'lhy4290/SubsidySystem',
+          'lhy4290/Stock-Platform'
         ], 
       },
     },
